@@ -108,7 +108,7 @@ func newDefaultConfig() *Config {
 			"https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/Vless-Reality-White-Lists-Rus-Mobile-2.txt",
 			"https://raw.githubusercontent.com/whoahaow/rjsxrd/refs/heads/main/githubmirror/bypass/bypass-all.txt",
 			"https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-CIDR-RU-all.txt",
-			"https://raw.githubusercontent.com/kulikovdima912-eng/my-checked-servers./refs/heads/main/Rep"
+
 		},
 	}
 }
